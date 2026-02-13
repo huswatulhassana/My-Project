@@ -1,0 +1,39 @@
+.best{
+    text-align: center;
+    background-image: url(./image/hospital.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 66%;
+    width: 100%;
+}
+.test1{
+    background-color: rgba(5, 5, 61, 0.342);
+    color: white;
+    /* -bottom: 300%; */
+    padding-bottom: 175px;
+    padding-top: 150px;
+    h2{
+       font-size:40px;
+    }
+    h1{
+        padding-top: 20px;
+        font-size: 70px;
+    }
+}
+.mini-nav{
+    margin-top: 20px;
+    display: flex;
+    font-size: 30px;
+    margin-left: 45%;
+    gap: 10px;
+    p{
+        margin-top: -10px;
+    }
+}
+.pick{
+    justify-content: center;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
